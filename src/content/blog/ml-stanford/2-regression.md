@@ -1,6 +1,6 @@
 ---
 title: "Regression with Multiple Input Variables"
-description: "Deep dive into multiple linear regression, vectorization, gradient descent, feature scaling, and polynomial regression."
+description: "Multiple linear regression, vectorization, gradient descent, feature scaling, and polynomial regression."
 pubDate: "2024-03-20T10:00:00Z"
 updatedDate: "2024-03-20"
 tags: ["Machine Learning", "Regression", "Gradient Descent"]

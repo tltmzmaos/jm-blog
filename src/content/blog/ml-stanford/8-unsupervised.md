@@ -1,6 +1,6 @@
 ---
 title: "Unsupervised Learning: K-means Clustering and Anomaly Detection"
-description: "Explore core concepts of unsupervised learning, including K-means clustering, optimization strategies, and how anomaly detection systems are designed and evaluated."
+description: "K-means clustering and how anomaly detection systems are built and evaluated."
 pubDate: "2024-04-09"
 tags: ["Machine Learning", "Unsupervised Learning", "Clustering"]
 author: "Jongmin Lee"

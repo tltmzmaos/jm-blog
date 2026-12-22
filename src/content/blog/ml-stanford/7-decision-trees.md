@@ -1,6 +1,6 @@
 ---
 title: "Decision Trees and Ensembles: From Splits to Random Forests and XGBoost"
-description: "A complete guide to decision trees, covering entropy, information gain, one-hot encoding, regression trees, and ensemble methods like Random Forest and XGBoost."
+description: "Decision trees with entropy and information gain, one-hot encoding, regression trees, and ensembles like random forests and XGBoost."
 pubDate: "2024-04-03"
 tags: ["Machine Learning", "Decision Trees", "XGBoost"]
 author: "Jongmin Lee"

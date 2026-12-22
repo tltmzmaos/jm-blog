@@ -1,6 +1,6 @@
 ---
 title: "Practical Advice for Applying Machine Learning"
-description: "Learn how to make decisions, evaluate models, handle bias and variance, and manage real-world ML workflows with cross-validation, error analysis, and transfer learning."
+description: "Deciding what to try next: model evaluation, cross-validation, bias and variance, error analysis, and transfer learning."
 pubDate: "2024-04-01"
 tags: ["Machine Learning", "Model Evaluation", "Best Practices"]
 author: "Jongmin Lee"

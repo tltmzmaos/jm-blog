@@ -1,6 +1,6 @@
 ---
 title: "Understanding Neural Networks: From Biology to TensorFlow"
-description: "A comprehensive guide to neural networks, forward propagation, TensorFlow implementation, and efficient matrix computations."
+description: "Neural network layers, forward propagation, a TensorFlow implementation, and vectorized matrix computation."
 pubDate: "2024-03-26T12:00:00Z"
 tags: ["Machine Learning", "Neural Networks", "TensorFlow"]
 author: "Jongmin Lee"

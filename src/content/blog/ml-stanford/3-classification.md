@@ -1,6 +1,6 @@
 ---
 title: "Logistic Regression: From Sigmoid to Regularization"
-description: "A comprehensive breakdown of logistic regression, sigmoid function, loss functions, and regularization for classification tasks."
+description: "Logistic regression for classification: the sigmoid function, the loss function, and regularization."
 pubDate: "2024-03-24T11:00:00Z"
 tags: ["Machine Learning", "Classification", "Logistic Regression"]
 author: "Jongmin Lee"

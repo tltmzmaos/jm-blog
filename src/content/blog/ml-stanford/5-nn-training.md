@@ -1,6 +1,6 @@
 ---
 title: "Training Neural Networks: Activation Functions, Backpropagation, and TensorFlow Implementation"
-description: "Explore how neural networks are trained with gradient descent, softmax, and backpropagation using TensorFlow. Understand activation functions and multiclass classification techniques."
+description: "Training neural networks in TensorFlow: activation functions, softmax for multiclass classification, and backpropagation."
 pubDate: "2024-03-28"
 tags: ["Machine Learning", "Neural Networks", "TensorFlow"]
 author: "Jongmin Lee"
