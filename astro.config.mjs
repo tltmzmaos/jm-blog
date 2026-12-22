@@ -15,6 +15,11 @@ export default defineConfig({
   // redirects /posts/x to /posts/x/. Links with the slash skip that hop,
   // and the dev server 404s on any link that forgets it.
   trailingSlash: 'always',
+  // Removed posts point to the closest post still up, so old links don't 404.
+  redirects: {
+    '/posts/dev/ai-dev-experience-after-job-change/':
+      '/posts/dev/team-ai-observations/',
+  },
   integrations: [sitemap()],
   markdown: {
     shikiConfig: {
